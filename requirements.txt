@@ -1,0 +1,34 @@
+# Core FastAPI Dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Database
+sqlalchemy==2.0.23
+asyncpg==0.29.0
+alembic==1.12.1
+
+# Redis and Celery
+redis==5.0.1
+celery==5.3.4
+
+# Data Validation and Configuration
+pydantic==2.5.0
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+
+# HTTP Client
+httpx==0.25.2
+
+# AI/ML Dependencies for Future Phases
+# Note: These will be added in Phase 1
+# crewai>=0.1.0
+# langchain>=0.1.0
+# google-generativeai>=0.3.0
+
+# Document Processing (Future Phase 1)
+# pymupdf>=1.23.0
+# pytesseract>=0.3.10
+# pillow>=10.0.0
+
+# Utilities
+python-multipart==0.0.6
